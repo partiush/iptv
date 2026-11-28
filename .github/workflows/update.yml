@@ -1,31 +1,27 @@
-name: Auto Update IPTV Playlist
+name: Update IPTV Playlist
 
 on:
   schedule:
-    - cron: '0 */12 * * *' # Runs automatically every 12 hours
-  workflow_dispatch:       # Lets you trigger it manually with a button tap
-
-permissions:
-  contents: write
+    - cron: '0 */6 * * *'
+  push:
+    paths:
+      - 'selected.txt'
+      - 'filter.py'
+  workflow_dispatch:
 
 jobs:
-  update:
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-      - name: Install dependencies
+      - name: Filter M3U Playlist
+        env:
+          M3U_URL: ${{ secrets.M3U_URL }}
+        run: python3 filter.py
+      - name: Commit updated files
         run: |
-          pip install requests playwright
-          playwright install chromium
-      - name: Run playlist updater
-        run: xvfb-run --auto-servernum python update.py
-      - name: Save updated playlist
-        run: |
-          git config user.name "IPTV Bot"
-          git config user.email "bot@users.noreply.github.com"
-          git add playlist.m3u
-          git commit -m "Update playlist" || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add channels.txt playlist.m3u
+          git diff --quiet && git diff --staged --quiet || git commit -m "Auto-update playlist"
           git push
