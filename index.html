@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TV Channel Picker</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 600px; margin: 0 auto; padding: 16px; background: #121212; color: #f1f1f1; }
+    input, button { width: 100%; box-sizing: border-box; padding: 12px; margin: 6px 0; border-radius: 8px; border: 1px solid #333; font-size: 16px; }
+    input { background: #1e1e1e; color: #fff; }
+    button { background: #2563eb; color: #fff; font-weight: bold; border: none; cursor: pointer; }
+    button:active { background: #1d4ed8; }
+    .row { display: flex; align-items: center; gap: 10px; padding: 10px; border-bottom: 1px solid #262626; }
+    .row input[type="checkbox"] { width: 22px; height: 22px; margin: 0; }
+    .status { padding: 10px; background: #1e293b; border-radius: 8px; margin: 10px 0; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h2>Parents TV Channel Picker</h2>
+  <input type="password" id="token" placeholder="Paste GitHub Token (saved in browser)" />
+  <input type="text" id="search" placeholder="Search channels..." oninput="render()" />
+  <button onclick="saveSelection()">Save Selected Channels</button>
+  <div class="status" id="status">Loading channel list...</div>
+  <div id="list"></div>
+
+  <script>
+    const parts = location.hostname.split('.');
+    const owner = parts[0];
+    const repo = location.pathname.split('/')[1];
+    let allChannels = [];
+    let selectedSet = new Set();
+    let fileSha = null;
+
+    const tokenInput = document.getElementById('token');
+    tokenInput.value = localStorage.getItem('gh_pat') || '';
+    tokenInput.addEventListener('change', () => localStorage.setItem('gh_pat', tokenInput.value.trim()));
+
+    async function init() {
+      try {
+        const chRes = await fetch('channels.txt?t=' + Date.now());
+        if (chRes.ok) {
+          allChannels = (await chRes.text()).split('\n').map(s => s.trim()).filter(Boolean);
+        }
+        const selRes = await fetch('selected.txt?t=' + Date.now());
+        if (selRes.ok) {
+          (await selRes.text()).split('\n').map(s => s.trim()).filter(Boolean).forEach(c => selectedSet.add(c));
+        }
+        document.getElementById('status').innerText = `Loaded ${allChannels.length} channels (${selectedSet.size} selected).`;
+        render();
+      } catch (e) {
+        document.getElementById('status').innerText = 'Run the GitHub Action once first to load channels.';
+      }
+    }
+
+    function render() {
+      const q = document.getElementById('search').value.toLowerCase();
+      const list = document.getElementById('list');
+      list.innerHTML = '';
+      // Show selected channels first, then matching unselected channels
+      const sorted = [...allChannels].sort((a, b) => {
+        const aSel = selectedSet.has(a) ? 0 : 1;
+        const bSel = selectedSet.has(b) ? 0 : 1;
+        return aSel - bSel || a.localeCompare(b);
+      });
+
+      sorted.filter(c => c.toLowerCase().includes(q)).slice(0, 300).forEach(name => {
+        const row = document.createElement('label');
+        row.className = 'row';
+        const cb = document.createElement('input');
+        cb.type = 'checkbox';
+        cb.checked = selectedSet.has(name);
+        cb.onchange = () => {
+          if (cb.checked) selectedSet.add(name);
+          else selectedSet.delete(name);
+          document.getElementById('status').innerText = `${selectedSet.size} channels selected.`;
+        };
+        row.appendChild(cb);
+        row.appendChild(document.createTextNode(name));
+        list.appendChild(row);
+      });
+    }
+
+    async function saveSelection() {
+      const token = tokenInput.value.trim();
+      if (!token) return alert('Paste your GitHub Token first.');
+      const status = document.getElementById('status');
+      status.innerText = 'Saving to GitHub...';
+
+      const apiUrl = `https://api.github.com/repos/${owner}/${repo}/contents/selected.txt`;
+      const getRes = await fetch(apiUrl, { headers: { Authorization: `Bearer ${token}` } });
+      if (getRes.ok) {
+        const data = await getRes.json();
+        fileSha = data.sha;
+      }
+
+      const content = btoa(unescape(encodeURIComponent([...selectedSet].join('\n') + '\n')));
+      const putRes = await fetch(apiUrl, {
+        method: 'PUT',
+        headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          message: 'Update selected TV channels',
+          content,
+          ...(fileSha ? { sha: fileSha } : {})
+        })
+      });
+
+      if (putRes.ok) {
+        status.innerText = 'Saved! GitHub is updating your playlist.m3u now (takes ~30 seconds).';
+      } else {
+        status.innerText = 'Error saving. Check your GitHub Token permissions.';
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
