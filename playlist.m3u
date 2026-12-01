@@ -91,3 +91,5 @@ https://sxcce.dpdns.org/jtv/301585.m3u8
 https://sxcce.dpdns.org/jtv/304056.m3u8
 #EXTINF:-1 tvg-id="300270" tvg-logo="https://img.media.jio.com/tvpimages/20/59/300270_1753198448999_l_medium.jpg" tvg-language="Hindi",Sony YAY
 https://sxcce.dpdns.org/jtv/300270.m3u8
+#EXTINF:-1 tvg-id="301036" tvg-logo="https://img.media.jio.com/tvpimages/29/72/301036_1794805913447_l_medium.jpg" tvg-language="Hindi",Aaj Tak
+https://sxcce.dpdns.org/jtv/301036.m3u8
