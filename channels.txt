@@ -144,6 +144,7 @@ Colors Rishtey
 Colors Super
 Colors Tamil
 Colors Tamil HD
+CTV Channel
 Ctvn Akd Plus
 CVR English
 CVR Health
@@ -824,6 +825,7 @@ Tamil Naaptol
 Tamilan Television
 Tarang Music
 Tarang TV
+Tarang Utsav
 Tehzeeb TV
 Telugu Naaptol
 TeluguOne
