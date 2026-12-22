@@ -1,7 +1,3 @@
-&Pictures
-&Pictures HD
-&TV HD
-&xplor HD
 10 TV
 22Scope News
 3.0 TV
@@ -19,6 +15,8 @@ Aadinath TV
 Aaj Ki Khabar
 Aaj Tak
 Aakash Aath
+Aaryaa Bhakti
+Aaryaa Cinema
 Aaryaa TV
 Aastha
 Aastha Bhajan
@@ -26,21 +24,24 @@ Aastha Gujarati
 Aastha Kannada
 Aastha Telugu
 ABC Australia
-ABN Andhra Jyothy
+ABN Andhra Jyothi
 ABP Ananda
 ABP Asmita
 ABP Ganga
 ABP Majha
 ABP Nadu
-ABP News
+ABP News India
 ABP Sanjha
 Adhya Bhakti
-Adhyatam TV
-akhon Kolkata Plus
+Adhyatma TV
+Adithya TV
+Akhon Kolkata Plus
 AL Jazeera
 Alankar
 All Women's Sports Network
-AlrightTV
+Alright TV
+Amar Bangla TV
+Amar Digital TV
 Amar Ujala
 Amrita TV
 Amritwani TV
@@ -49,14 +50,20 @@ Anaadi TV
 Anand TV
 Anand Wari TV
 ANB News
-Angel TV
-Animal Planet
-Animal Planet HD
+And Flix HD
+And Pictures HD
+And TV HD
+Angel TV HD
+Animal Planet English
+Animal Planet HD English
+Animal Planet HD Hindi
+Animal Planet HD Tamil
+Animal Planet HD Telugu
+Animal Planet Hindi
+Animal Planet Tamil
+Animal Planet Telugu
 Animax
 Anjan TV
-Anmol Cinema
-Anmol Cinema 2
-Anmol TV
 ANN Entertainment
 ANN News
 Apex Entertainment
@@ -70,7 +77,6 @@ Asianet Movies
 Asianet Movies HD
 Asianet News
 Asianet Plus
-Asianet Suvarna News
 Asom Live 24
 Assam Talks
 Atmadarshan TV
@@ -87,60 +93,75 @@ Bansal News
 BH OTT India Fest 2026
 Bhagyam TV
 Bhakthi Siri
+Bhakti Sagar TV
 Bhakti TV
-BhaktiSagar TV
 Bharat 24
 Bharat Express
 Bharat Samachar
 Bharat Update
+Bhojpuri Cinema
 Bhojpuri Junction
-Big Magic
 Big TV
-BIGTV 24/7
+Big TV 24x7
 Bloomberg Originals
 Bloomberg TV+
 Bollywood Masala
+Boogle Bollywood
 Box HD
-Brave TV
+BRAVE TV
 Brio TV
 Brit Asia
 BRK News
 BSTV
 BVG
+BVTV
 Calcutta News
-Calvary TV
-Cartoon Network
-Cartoon Network HD+
-Channel News Asia
+Calvary
+Cartoon Network HD+ English
+Cartoon Network HD+ Hindi
+Cartoon Network HD+ Kannada
+Cartoon Network HD+ Malayalam
+Cartoon Network HD+ Marathi
+Cartoon Network HD+ Tamil
+Cartoon Network HD+ Telugu
+Cartoon Network Hindi
+Cartoon Network Kannada
+Cartoon Network Malayalam
+Cartoon Network Marathi
+Cartoon Network Tamil
+Cartoon Network Telugu
+Channel News Asia International
 Channel Vision
 Channel Win
 Chardikla Time TV
+Chintu TV
+Chutti TV
 Cine Jomjomat
 CNBC Awaaz
 CNBC Bajar
 CNBC TV18
-CNBC TV18 Prime HD
+CNBC TV18 Prime
 CNN
-CNN News18
-Colors
-Colors Bangla
+CNN NEWS18
 Colors Bangla Cinema
 Colors Bangla HD
+Colors Bangla SD
 Colors Cineplex
 Colors Cineplex Bollywood
 Colors Cineplex HD
-Colors Cineplex Superhits
+Colors Cineplex Superhit
 Colors Gujarati
 Colors Gujarati Cinema
 Colors HD
-Colors Infinity
 Colors Infinity HD
-Colors Kannada
+Colors Infinity SD
 Colors Kannada Cinema
 Colors Kannada HD
-Colors Marathi
+Colors Kannada SD
 Colors Marathi HD
+Colors Marathi SD
 Colors Rishtey
+Colors SD
 Colors Super
 Colors Tamil
 Colors Tamil HD
@@ -150,9 +171,13 @@ CVR English
 CVR Health
 CVR News
 CVR OM Spiritual
+CyberPeace TV
 D Tamil
 DA News Plus
+Dada Bhagwan Foundation
+Dada Bhagwan Foundation Gujarati
 Daily Post News
+Dangal
 Darshan 24
 DD Arunprabha
 DD Bangla
@@ -168,11 +193,19 @@ DD Malayalam
 DD National
 DD News
 DD North East
-DD Odia
+DD Oriya
 DD Punjabi
-DD Rajasthan
+DD Rajasthan (Jaipur)
 DD Sahayadri
 DD Saptagiri
+DD Sathee 1
+DD Sathee 2
+DD Sathee 3
+DD Sathee 4
+DD Sathee 5
+DD Sathee 6
+DD Sathee 7
+DD Sathee 8
 DD Sports
 DD Swayam Prabha 23
 DD Swayam Prabha 24
@@ -192,10 +225,10 @@ DD Swayam Prabha 37
 DD Swayam Prabha 38
 DD Swayam Prabha 39
 DD Swayam Prabha 40
-DD Urdu
+DD Tamil
+DD urdu
 DD Uttar Pradesh
 DD Yadagiri
-DD5 Podhigai
 DD9 chandana (kannada)
 Desi Channel
 Desi Music Station
@@ -206,28 +239,43 @@ Dhool TV
 Dhoom Music Bangla
 Dice Media
 Digishala
-Discovery Channel
-Discovery HD
+Discovery Bengali
+Discovery English
+Discovery HD Bengali
+Discovery HD English
+Discovery HD Hindi
+Discovery HD Kannada
 Discovery HD Malayalam
-Discovery Kids
+Discovery HD Tamil
+Discovery HD Telugu
+Discovery Hindi
+Discovery Kannada
+Discovery Kids Hindi
 Discovery Kids Kannada
-Discovery Science
+Discovery Kids Malayalam
+Discovery Kids Tamil
+Discovery Kids Telugu
+Discovery Malayalam
+Discovery Science English
+Discovery Science Hindi
 Discovery Tamil
+Discovery Telugu
 Discovery Turbo
 Disha tv
-Disney
+Disney Channel
 Disney International HD
 Disney Junior
-Divya
 Divya Bhajan
+Divya TV
 Divya Vani
 Divyalok TV
 DNN
 DocuBay
-ducktv
+Duck TV
 dw
 DY 365
-E24
+E 24
+Epic
 Epic Bharat
 EPIC Bhojpuri
 Epic Kids
@@ -236,12 +284,16 @@ Eros Universe Bollywood Cinema
 Eros Universe Entertainment
 ET Now
 ET Now Swadesh
-ETV Andhra Pradesh
+ETV Andhra pradesh
+ETV Beats
 ETV Cinema
 ETV Cinema HD
+ETV Comedy
 ETV HD
+ETV Josh
 ETV Life
 ETV Music
+ETV News
 ETV Plus
 ETV Plus HD
 ETV Telangana
@@ -249,29 +301,35 @@ ETV Telugu
 Euro News
 Eurosport
 Eurosport HD
+Fakt Marathi
 Fashion India
+FAST TEST
 Fast1
 Fateh TV
 FilterCopy
 First India News
 Firstpost
+Flexibility Yoga
 Flower TV
 FM News
 Focus Plus TV
 Food Food
-Food XP
+Foodxp
 France 24
 FTV HD
+Ganga Darshan Varanasi
 Gangaur
 Garv Punjabi Gurbani
 Garvi Gujarat
 Garvi Gujarat Gujarati
 Ghaint Punjab
+Global Sanjh
 Globeon Television
 Globetrotter
 God TV
 Gomantak TV
 Good News Today
+GOOD TiMES
 Goodness
 GoodNews Channel
 Gospel TV
@@ -282,8 +340,9 @@ GS TV
 GTC News
 GTC Punjabi
 Guarantee News
-GUJARAT FIRST 24X7 NEWS
-Gujarat Wild TV
+Guided Meditation
+Gujarat  Wild TV
+Gujarat 1st 24x7
 Gulistan News
 Gurkibani
 Gusto TV
@@ -292,23 +351,31 @@ Hare krsna
 Hare Krsna Music
 Hare Krsna Pravachan
 Harvest TV 24x7
+Haryanvi Hits
 Hello Meghalaya
+HHDL
 Hi Dost!
 Hindi Khabar
 Hindu Dharmam
 History TV18
 History TV18 HD
 History TV18 HD Hindi
+History TV18 HD Tamil
+History TV18 HD Telugu
 HM TV
 HNN 24x7
 Holidaycapes by Stingray
+HooplaKidz TV
 Hornbill TV
-Hungama TV
-i News
-IBC 24
+Hosanna TV
+Hungama
+I News
+IBC24
 Icarus Sports
+Ichhapuran Balaji Rajasthan
 ID Times
 ID TV
+In Goa 24x7
 IND 24
 India Ahead
 India Daily 24x7
@@ -318,7 +385,7 @@ India News Haryana
 India News MP
 India News Punjab
 India News Rajasthan
-India News UP UK
+India News UP
 India Superfast
 India Today
 India TV
@@ -329,12 +396,15 @@ India Voice
 INH 24x7
 Insync
 INTRAVEL
-Investigation Discovery
-Investigation Discovery HD
+Investigation Discovery English
+Investigation Discovery HD English
+Investigation Discovery HD Hindi
+Investigation Discovery Hindi
 INWILD
 Ishwar TV
 Ishwar Vani Tv
 ISKCON Bangalore
+Itivali Varthalu on JioNews
 J Movies
 Jai Maharashtra
 Jaihind tv
@@ -352,48 +422,63 @@ Jaya Plus
 Jaya TV HD
 Jeevan TV
 Jeewan Bhakti
-Jinvani Channel
+Jinvani TV
+Jio Adipoli Movies
 Jio Events HD
+Jio Home
+Jio Semma Cinema
 JioGames HD
-JioHome
 JK 24x7 News
 JOJO TV
 Jonack
 Jothi TV
 Journy
-JUS One HD
-JUS Punjabi HD
+JUS ONE HD
+JUS PUNJABI HD
+Jyothishavartha
 K News India
 Kadak
 Kairali News
 Kairali TV
+Kairali WE TV
 Kalaignar Seithigal
 Kalaignar TV
 Kalinga TV
+Kalyan TV
 Kanak News
+Kannur One
 Kappa TV
+Kartavya TV
 Kashish News
-Kaumudy
+Kaumudy TV
 KCM
 Khabar Fast
 Khabhar Bharat 360
-Kite Victers
+KITE VICTERS
 Knock Bhakti
 Knock TV
+Kochu TV
 Kolkata TV
 Kripa TV
 Krishi Pitaara
+Krishna Vani
 KTV Bangla
+KTV HD
+Kushi TV
 Lakshya TV
 Lancs TV HD
 Lionsgate Play
 Live India News 24
 Live Times
 Living India News
-Lokshahi Marathi
+Lokshahi News
 LOVEWORLD TV
-LUXE TV HD
+LUXE TV
 M Nadu
+Maa Gold
+Maa HD
+Maa Movies HD
+Maa Music
 Madha TV
 Madhimugam TV
 Mahaa Bhakthi
@@ -405,8 +490,10 @@ Makkal TV
 Malaimurasu Seithigal
 Malanadu TV
 Malyalam Naaptol
+Manage Stress
 Manas Bhakti
 Manav Dharam
+Mangalmay Live
 Manorama News
 Mantavya News
 Mantra TV
@@ -425,43 +512,43 @@ mh1 Shraddha
 Mirror Now
 MK Six
 MKN News
+Mon TV Bangla
 Moon TV
 Movie Music by Stingray
 Mr. Bean
 MTV
 MTV HD
 Munsif TV
+Muscle Strength
 Music India
 Nambikkai
 Namma Bangalore
 Namma TV
-Nandighosha TV
+Nandighosha
 Nat Geo Wild
 Nat Geo Wild HD
-Nation27
+Nation 27
 National Geographic
 National Geographic HD
 NAXATRA SAMACHAR PLUS
 ND 24
 NDTV
-NDTV GOOD TiMES
 NDTV India
 NDTV Marathi
 NDTV MPCG
 NDTV Profit
 NDTV Rajasthan
 NE News
-Nepal 1
-Network10
+Nepal one
+Network 10
 New LiveTV
 News 1 India
-News 18 Gujarati
-News 18 UP
+News 18 India
 News 24
-News 24 MP CH
+NEWS 24 MPCG
 News 360
 News 9
-News Capital
+News Capital Gujarat
 News Capital Market
 News First
 News Flash
@@ -469,13 +556,12 @@ News Hour
 News India 24x7
 News J
 News Leader
-News live Bangla
 News Malayalam
 News Nation
 News State Bihar Jharkhand
-News State MP CG
+News State MPCG
 News State Punjab Haryana Himachal
-News State UP Uttarakhand
+News State UK UP
 News Tamil 24x7
 News Time TV
 News TV India
@@ -484,56 +570,66 @@ News X
 News X World
 News11
 News11 Bharat
-News18 Assam North East
+News18 Assam NE
 News18 Bangla
 News18 Bihar Jharkhand
-News18 Delhi NCR / Jammu / Kashmir
-News18 India
+News18 Delhi NCR JK
+News18 Gujarati
 News18 Kannada
 News18 Kerala
-News18 Madhya Pradesh Chhattisgarh
 News18 Marathi
+News18 MP Chhattisgarh
 News18 Odia
-News18 Punjab / Haryana / Himachal
+News18 Punjab Haryana Himachal
 News18 Rajasthan
-News18 Tamil Nadu
+News18 Tamil nadu
+News18 UP Uttarakhand
 News7 Tamil
 Newslive
+Newslive Bangla
 NH BollyFlix
 NH BollyGold
 NH BollyRaga
-NHK WORLD-JAPAN
-Nick
+NHK World Japan
+Nick Bangla
 Nick HD+
-Nick Jr
+Nick Hindi
+Nick Junior
+Nick Kannada
+Nick Malayalam
+Nick Marathi
+Nick Tamil
+Nick Telugu
+Nickelodeon Jr.
 Nijam TV
 Nimbark TV
 NK TV Bangla
+NK TV Plus
 NKR TV
-NKTV 24X7
 NL TV
 North East Live
 NTC TV
-NTV Telugu
+NTV
+Om Shanti
 OM TV
 Onkar News
 Only Music
-Oscar Movies Bhojpuri
+Oscar Movies
 OTV
 Oye Music
 Padel Time TV
 Panjab TV
 Paras tv
 Pasand
+PEACE MUSIC
 Peace of Mind
 Penta TV
 Peppers TV
 Pickleball Now
+Pitaara
 Pitaara Comedy
-Pitaara Movies
 Plus Test 1
-Plus Test2 HD
-PlusTest3HD
+PlusTest2 HD
 PM e Vidya 01
 PM e Vidya 02
 PM e Vidya 03
@@ -549,24 +645,30 @@ PM e Vidya 12
 PMC Hindi
 PMC Telugu
 Pocket Films
-Pogo
+Pogo Hindi
+Pogo Kannada
+Pogo Malayalam
+Pogo Marathi
+Pogo Tamil
+Pogo Telugu
 Polimer News
 Polimer TV
+Power Kids TV
 Power TV
-PowerKids TV
 Powervision TV
 Prabhu Sandesh
 Prabhu Vani Tv
 Prag News
 Prameya News 7
+Pramukha Suddi on JioNews
 Prarthana Bhawan
 Prarthana Life
 Prati Shirdi Saibaba
 Pratidin Time
-Pravah Pictures
+Prime 9 News
 Prime Asia HD
 Prime News
-Prime9 Plus
+Propex TV
 PTC Chak De
 PTC Music
 PTC News
@@ -579,51 +681,62 @@ Public Music
 Public TV
 Pudhari News
 Punjab Plus
+Punjab School TV
 Punjabi Hits
 Punjabi Melodies
 Punjabi Shorts
 Pure Pink
-Puthiya Thalaimurai
+Purnima TV
+Puthiya Thalimurai
+Puthiya Varthakal on JioNews
 Puthu Yugam
 Qello Concerts by Stingray
 R Bangla
 R Business
-R Kannada
 R Plus
 R Plus Gold
+R TV Bhakthi
+R.Kannada
+RadheKrishna TV
 Raftaar Media
 Raj Digital Plus
 Raj Music Kannada
+Raj Music Malayalam
+Raj Music Telugu
 Raj Musix
-Raj Musix Malayalam
-Raj Musix Telugu
-Raj News 24x7
 Raj News Kannada
 Raj News Malayalam
 Raj News Telugu
+Raj News 24x7
 Raj Pariwar
 Raj TV
+Rajyoga TV
+Rajyoga TV Kannada
 Ramdhenu
 Rang
 Rangamanch
 Rashtram
 Red Bull TV
+RedBull UltraView
+Rengoni
 Reporter TV
 Republic Bharat
 Republic TV
+Restful Sleep
 Roja Movies
 Roja TV
 Rongeen TV
 Rozana Spokesman 24x7
 RT India
 Rupashi Bangla
-Saam Tv
+Saam TV
+Sabka Bazaar
 Sach Bedhadak
 Sadhguru Television Dolby
+Sadhna
 Sadhna Gold
 Sadhna News MP CG
 Sadhna News Plus
-Sadhna TV
 Sadvidya TV
 Safari TV
 Saga Music
@@ -647,26 +760,32 @@ Sangeet Bhojpuri
 Sangeet Marathi
 Sanjha TV
 Sanmarg Tv
+Sansad TV
 Sansad TV 1 HD
 Sansad TV HD
 Sansad TV Rajya Sabha
-Sansad TV SD
 Sanskar
+Sanskrit Ganga
 Santvani
 Sarv Dharam Sangam
 Sathiyam TV
 Satsang TV
-SHALOM TV
+SET HD
+SET HD STB
+Set SD
+Shalom
+Shark Tank India S5
 Sharnam TV
 Shekinah TV
 Shemaroo Bollywood
 Shemaroo Filmy Gaane
-Shemaroo Marathi Bana
+Shemaroo MarathiBana
 Shemaroo TV
 Shiksha TV
 Shree Salangpur Dham
 Shree Sanatan TV
 Shri Disha Bhakti
+Shri Mangal Dev Grah Temple
 Shri Shyam TV
 Shubh TV
 Shubhsandesh TV
@@ -677,93 +796,73 @@ Sikh Ratnavali
 Siri Kannada
 SMBC TV
 Soham TV
-Sonar Bangla
+Sonar bangla
 SongDew TV
-Sonic
-Sony Aath
+Sonic Bangla
+Sonic Hindi
+Sonic Kannada
+Sonic Malayalam
+Sonic Marathi
+sonic Tamil
+Sonic Telugu
+Sony aath
 Sony BBC Earth HD
-Sony Entertainment Television HD
-Sony Marathi
-Sony MAX 2
-Sony MAX HD
+Sony BBC Earth HD English
+Sony BBC Earth HD Tamil
+Sony BBC Earth HD Telugu
+Sony BBC Earth SD
+Sony LIV Sports 1
+Sony LIV Sports 2
+Sony LIV Sports 3
+Sony Liv Sports 4 Kannada
+Sony LIV Sports 4 Tamil
+Sony LIV Sports 4 Telugu
+Sony LIV Sports 5
+Sony Marathi SD
+Sony Max HD
+Sony Max HD EPG
+Sony Max SD
 Sony MAX1
-Sony PAL
-Sony PIX HD
+Sony MAX2
+Sony MAX2 EPG
+Sony Pal
+Sony Pix HD
+Sony SAB
 Sony SAB HD
-Sony Sports Ten 1 HD
-Sony Sports Ten 2 HD
-Sony Sports Ten 3 Hindi HD
+Sony Sports Ten 1 HD STB
+Sony Sports Ten 2 HD STB
+Sony Sports Ten 3 Hindi HD STB
 Sony Sports Ten 4 Kannada
-Sony Sports Ten 4 Tamil
-Sony Sports Ten 4 Telugu
-Sony Sports Ten 5 HD
+Sony Sports Ten 4 Tamil STB
+Sony Sports Ten 4 Telugu STB
+Sony Sports Ten 5 HD STB
+Sony Ten 1
+Sony Ten 1 HD
+Sony Ten 2 HD
+Sony Ten 3 HD Hindi
+Sony Ten 3 Hindi
+Sony Ten 4 HD Tamil
+Sony Ten 4 HD Telugu
+Sony Ten 4 Tamil
+Sony Ten 4 Telugu
+Sony Ten 5
+Sony Ten 5 HD
 Sony Vizha
-Sony WAH
-Sony YAY
+Sony Wah
+Sony Wah EPG
+SONY YAY Bengali
+Sony Yay Hindi
+SONY YAY Kannada
+SONY YAY Malayalam
+Sony Yay Tamil
+Sony Yay Telugu
 Spondon
 Sri Naga Sai Mandir
-Sri Sankara TV
+Sri Sankara
 Sri Venkateshwar Bhakti
 Sristi TV
-Star Bharat
-Star Bharat HD
-Star Gold
-Star Gold 2
-Star Gold 2 HD
-Star Gold HD
-Star Gold Romance
-Star Gold Select
-Star Gold Select HD
-Star Gold Thrills
-Star Jalsha
-Star Jalsha HD
-Star Kiran
-Star Maa
-Star Maa Gold
-Star Maa HD
 Star Maa Movies
-Star Maa Movies HD
-Star Maa Music
-Star Movies
-Star Movies HD
-Star Movies Select
-Star Movies Select HD
-Star Plus
-Star Plus HD
-Star Pravah
-Star Pravah HD
-Star Pravah Pictures HD
-Star Sports 1
-Star Sports 1 HD
-Star Sports 1 Hindi
-Star Sports 1 Hindi HD
-Star Sports 1 Kannada
-Star Sports 1 Tamil
-Star Sports 1 Tamil HD
-Star Sports 1 Telugu
-Star Sports 1 Telugu HD
-Star Sports 2
-Star Sports 2 HD
-Star Sports 2 Hindi
-Star Sports 2 Hindi HD
-Star Sports 2 Kannada
-Star Sports 2 Tamil
-Star Sports 2 Tamil HD
-Star Sports 2 Telugu
-Star Sports 2 Telugu HD
-Star Sports 3
-Star Sports Khel
-Star Sports Select 1
-Star Sports Select 1 HD
-Star Sports Select 2
-Star Sports Select 2 HD
 Star Suvarna
-Star Suvarna HD
-Star Suvarna Plus
-STAR Utsav
-Star Utsav Movies
-Star Vijay
-Star Vijay HD
 Stingray 2000s
 Stingray Classic Rock
 Stingray Cozy Cafe
@@ -772,23 +871,48 @@ Stingray Easy Listening
 Stingray Greatest Hits
 Stingray Naturescape
 Stingray The Spa
-Stingray Today's K-Pop
+Stingray Todays K-Pop
 Studio One
 Studio Yuva
 STV Bangla
 STV Haryana News
-Subharti TV
-Subhavaartha TV
+Subharti
+Subhavartha TV
 Subin TV
-Sudarshan News
+Sudarshan
+Sun Bangla
+Sun Gemini Comedy
+Sun Gemini HD
+Sun Gemini Life
+Sun Gemini Movies HD
+Sun Gemini Music HD
+Sun Life
+Sun Marathi
+Sun Music HD
+Sun Neo HD
+Sun News
+Sun Surya Comedy
+Sun Surya HD
+Sun Surya Movies
+Sun Surya Music
+Sun TV HD
+Sun Udaya Comedy
+Sun Udaya HD
+Sun Udaya Movies
+Sun Udaya Music
 Sundrani TV
 Super Hungama
 Superfine Films
 Suriya TV
-SVBC 2
+Suvarna HD
+Suvarna News
+Suvarna Plus
+SVBC
+SVBC2
 SVBC3
 SVBC4
 Swadesh News
+Swaralasika Sangeetalaya
 Swastik Stories
 Swastik TV
 Swatantra News
@@ -817,36 +941,57 @@ Swayam Prabha 22
 T News
 T SAT Nipuna
 T SAT Vidya
+Taajya Baatmya on JioNews
+Taaza Khabrein on JioNews
+Taaza Samachar on JioNews
 Taaza TV
 Tabbar Hits
 Taiwan Plus
 Tamil Janam
 Tamil Naaptol
+Tamil Times
 Tamilan Television
+Tarang
 Tarang Music
-Tarang TV
 Tarang Utsav
+Tatka Sangbad on JioNews
 Tehzeeb TV
 Telugu Naaptol
 TeluguOne
-Test TV+
+Ten 2
+TEST1 HD
+TEST10 HD
+TEST11 HD
+TEST12 HD
+TEST14 HD
+TEST2 HD
+TEST3 HD
+TEST5 HD
+TEST6 HD
+TEST8 HD
+TEST9 HD
+testa
+Thanthi One
 Thanthi TV
-Thanti One
 The Bonus
 Times NOW
 Times Now Navbharat
-Times Now World HD
-TLC
-TLC HD
+Times Now World
+TLC English
+TLC HD English
+TLC HD Hindi
+TLC Hindi
 TNP News
 TOI Global
 Total TV
-TravelXP HD
-TravelXP Tamil
+Travelxp HD
+Travelxp HD Hindi
+Travelxp Tamil
 Tulja Bhavani
 Tunes 6
 TV 100
 TV 5 Kannada
+TV 5 News
 TV13 Gujarati
 TV24
 TV27 News
@@ -854,7 +999,6 @@ TV45
 TV5 Chefs
 TV5 Info
 TV5 Monde
-TV5 News
 TV5 Voyage
 Tv7 Bharat
 Tv7 National
@@ -867,9 +1011,10 @@ TV9 Telugu
 Twenty Four News
 U Bangla
 Ultimate TV
-Unique Tv
+Ungal Seithigal on JioNews
+Unique TV
 V6 News
-Vaanavil  TV
+Vaanavil TV
 Valam TV
 Valam TV Dayro
 Vande Gujarat 1
@@ -890,30 +1035,34 @@ Vande Gujarat 8
 Vande Gujarat 9
 Vanitha
 Vasanth TV
-Vedant  Ras
+Vedant Ras
 Vedant Ras Swar Shree
-Vedic
-Velicham TV
+Vedic TV
+Velicham Tv
 Vendhar TV
 Venus Movies
 Vertent Samachar Plus 24x7
 Vietnam Today
+Vignesh TV
 Vijay Super
 Vijay Super HD
 Vijay Takkar
 Village TV
 VIP News
-Vissa
+Vissa TV
 Vistaar News
 Vistara News
-VTV News
-WE TV
+VROTT
+VTV Gujarati
+Weight Loss Yoga
 Wild Earth
 Wild Stuff
 Win TV
-WION
+Wion
 WPN World Punjabi News
 Yahoo Finance
+Yeshuaa TV
+Yoga for Beginners
 YRF Music
 Z10 TV
 ZB Bhakti
@@ -922,45 +1071,30 @@ ZB Music
 Zee 24 Ghanta
 Zee 24 Kalak
 Zee 24 Taas
-Zee Action
 Zee Bangla
-Zee Bangla HD
 Zee Bangla Sonar
 Zee Bharat
 Zee Bihar Jharkhand
 Zee Biskope
-Zee Bollywood
 Zee Business
-Zee Cinema
+Zee Cafe HD
 Zee Cinema HD
 Zee Cinemalu
-Zee Cinemalu HD
 Zee Classic
 Zee Delhi NCR Haryana
-Zee Kannada
-Zee Kannada HD
 Zee Kannada News
-Zee Keralam HD
-Zee Madhya Pradesh Chattisgarh
 Zee Marathi
 Zee Marathi HD
+Zee MP Chattisgarh
 Zee News
-Zee Power HD
-Zee Punjab Haryana Himachal Pradesh
-Zee Punjabi
-Zee Rajasthan News
+Zee Punjab Haryana HP
+Zee Rajasthan
 Zee Sarthak
-Zee Talkies
 Zee Talkies HD
 Zee Tamil
-Zee Tamil HD
-Zee Telugu
-Zee Telugu HD
 Zee Telugu News
-Zee Thirai HD
-Zee TV
 Zee TV HD
-Zee Uttar Pradesh Uttarakhand
+Zee UP UK
 Zee Yuva
 Zee Zest HD
 ZenLIFE by Stingray
