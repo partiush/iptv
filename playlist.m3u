@@ -8,13 +8,13 @@ https://sxcce.dpdns.org/jpf/m/PitaaraComedy_MOB.m3u8
 #EXTINF:-1 tvg-id="ZOOM" tvg-name="ZOOM" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zoom.png",ZOOM
 https://sxcce.dpdns.org/jpf/m/Zoom_MOB.m3u8
 #EXTINF:-1 tvg-id="9X Jalwa" tvg-name="9X Jalwa" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/9XJalwa1.png",9X Jalwa
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/9XJalwa/HLSPartner/index.m3u8?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/9XJalwa/HLSPartner/index.m3u8?__hdnea__=st=1798140862~exp=1798162462~acl=/*~hmac=7b6c0c0f66b015fc71e57cd324a316adba83daade232166316a1e295ae420428
 #EXTINF:-1 tvg-id="9X Tashan" tvg-name="9X Tashan" tvg-language="Punjabi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/9XTashan1.png",9X Tashan
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/9xTashan/HLSPartner/index.m3u8?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/9xTashan/HLSPartner/index.m3u8?__hdnea__=st=1798140862~exp=1798162462~acl=/*~hmac=7b6c0c0f66b015fc71e57cd324a316adba83daade232166316a1e295ae420428
 #EXTINF:-1 tvg-id="9x Jhakaas" tvg-name="9x Jhakaas" tvg-language="Marathi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/9xJhakaas22.png",9x Jhakaas
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/9xjhakaas/HLSPartner/index.m3u8?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/9xjhakaas/HLSPartner/index.m3u8?__hdnea__=st=1798140862~exp=1798162462~acl=/*~hmac=7b6c0c0f66b015fc71e57cd324a316adba83daade232166316a1e295ae420428
 #EXTINF:-1 tvg-id="9XM" tvg-name="9XM" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/9XM1.png",9XM
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/9xm/HLSPartner/index.m3u8?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/9xm/HLSPartner/index.m3u8?__hdnea__=st=1798140862~exp=1798162462~acl=/*~hmac=7b6c0c0f66b015fc71e57cd324a316adba83daade232166316a1e295ae420428
 #EXTINF:-1 tvg-id="PTC Music" tvg-name="PTC Music" tvg-language="Punjabi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/PTC_Music.png",PTC Music
 https://sxcce.dpdns.org/jpf/m/PTC_Music_MOB.m3u8
 #EXTINF:-1 tvg-id="Punjabi Hits" tvg-name="Punjabi Hits" tvg-language="Punjabi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Punjabi_Hits.png",Punjabi Hits
@@ -22,9 +22,9 @@ https://sxcce.dpdns.org/jpf/m/Punjabi_Hits_MOB.m3u8
 #EXTINF:-1 tvg-id="Tabbar Hits" tvg-name="Tabbar Hits" tvg-language="Punjabi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tabbar_Hits.png",Tabbar Hits
 https://sxcce.dpdns.org/jpf/m/Tabbar_Hits_MOB.m3u8
 #EXTINF:-1 tvg-id="Shemaroo Bollywood" tvg-name="Shemaroo Bollywood" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/smrbol.png",Shemaroo Bollywood
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/smrbol/HLSPartner/index.m3u8?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/smrbol/HLSPartner/index.m3u8?__hdnea__=st=1798140862~exp=1798162462~acl=/*~hmac=7b6c0c0f66b015fc71e57cd324a316adba83daade232166316a1e295ae420428
 #EXTINF:-1 tvg-id="Shemaroo Filmy Gaane" tvg-name="Shemaroo Filmy Gaane" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/smrfgn.png",Shemaroo Filmy Gaane
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/smrfgn/HLSPartner/index.m3u8?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/smrfgn/HLSPartner/index.m3u8?__hdnea__=st=1798140862~exp=1798162462~acl=/*~hmac=7b6c0c0f66b015fc71e57cd324a316adba83daade232166316a1e295ae420428
 #EXTINF:-1 tvg-id="Colors Cineplex HD" tvg-name="Colors Cineplex HD" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ColorsCineplexHD1.png",Colors Cineplex HD
 https://sxcce.dpdns.org/jpf/m/ColorsCineplexHD_MOB.m3u8
 #EXTINF:-1 tvg-id="Colors Cineplex Bollywood" tvg-name="Colors Cineplex Bollywood" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ColorsCineplexBollywood1.png",Colors Cineplex Bollywood
